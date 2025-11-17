@@ -1,0 +1,59 @@
+body {
+  font-family: sans-serif;
+  background: #fafafa;
+  margin: 0;
+  padding: 0;
+}
+
+#app {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1, h2 {
+  font-weight: 600;
+}
+
+.question {
+  margin-bottom: 25px;
+}
+
+.likert-group label {
+  display: block;
+  margin: 4px 0;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+button {
+  padding: 10px 16px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: none;
+  background: #4285f4;
+  color: white;
+}
+
+button:hover {
+  background: #3367d6;
+}
+
+.progress {
+  margin-bottom: 20px;
+  height: 8px;
+  background: #ddd;
+  border-radius: 4px;
+}
+
+.progress-inner {
+  height: 8px;
+  background: #4285f4;
+  width: 0%;
+  border-radius: 4px;
+}
